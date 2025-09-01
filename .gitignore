@@ -1,0 +1,22 @@
+# .gitignore (recommended)
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Virtual envs
+venv/
+env/
+.env
+
+# Data (do not commit large raw datasets)
+data/
+*.csv
+
+# Mac
+.DS_Store
